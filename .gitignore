@@ -1,0 +1,7 @@
+# Local team wiring — do not publish
+config.md
+/state/
+CONTINGENCY
+*.secret
+.env
+.DS_Store
