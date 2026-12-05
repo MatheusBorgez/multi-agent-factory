@@ -7,3 +7,6 @@ CONTINGENCY
 *.secret
 .env
 .DS_Store
+
+# Built release artifacts
+*.zip
