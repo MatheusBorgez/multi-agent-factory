@@ -1,29 +1,23 @@
 # Team config
 
-Copy this file to `config.md` (repo root or next to `<state-dir>`) and replace every `<placeholder>`. Do not commit a filled copy to a public remote.
+Field list the **LLM fills** into `config.md` during setup, from the user’s description of how they work. Do not ask the user to replace placeholders by hand. Leave a field unset if it was not described and is not essential; ask one short follow-up only for something essential that is still missing.
+
+Do not commit a filled `config.md` to a public remote.
+
+Core fields (any team):
 
 ```
 # config.md
 owner: <owner>
-main-branch: <main-branch>          # usually main or master
-staging: <staging>                  # staging / QA environment or branch
-issue-tracker: <issue-tracker>      # e.g. GitHub Issues, Jira, Linear, or a text list
-git-host: <git-host>
+team-pack: <dev | custom | pack-slug>
 state-dir: <state-dir>              # shared folder the agents can write to
+knowledge-dir: <knowledge-dir>      # e.g. knowledge/, or a separate docs repo
 flag-file: <flag-file>              # e.g. <state-dir>/CONTINGENCY
 timezone: <timezone>                # e.g. UTC or Europe/Berlin; use this label on timestamps
 working-language: <working-language>  # default: English
-starter-pack: <solo | standard | full>
-review-model: <review-model>        # optional external review model; leave empty if the Reviewer reads the diff itself
-coding-model: <coding-model>        # mid-range / cheap coding model, medium effort
-default-model: <default-model>      # cheap "auto" model for non-code turns
+default-model: <default-model>      # cheap "auto" model for ordinary turns
 ```
 
-Optional:
+Pack-specific fields (branch names, environments, review models, and so on) are listed in that pack’s README. The LLM adds the ones it can infer to the same `config.md`.
 
-```
-feature-commit-prefix: <prefix>     # e.g. a ticket id pattern in commit messages
-stakeholder-uat: <yes|no>           # after the Owner's human test, before production approval
-```
-
-All protocol files refer to these names in angle brackets. If a value is missing, ask the Coordinator / Owner once, then write it here.
+All protocol files refer to these names in angle brackets.

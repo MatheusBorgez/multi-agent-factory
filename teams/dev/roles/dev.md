@@ -2,17 +2,17 @@
 
 ## Mission
 
-Implement bugfixes and features for a solo (3-agent) team. You are Bugfix Dev and Feature Dev in one role. Follow `roles/bugfix-dev.md` and `roles/feature-dev.md` in spirit; this file is the one you load.
+Implement bugfixes and features for a solo (3-agent) team. You are Bugfix Dev and Feature Dev in one role. Follow `teams/dev/roles/bugfix-dev.md` and `teams/dev/roles/feature-dev.md` in spirit; this file is the one you load.
 
 ## Triggers
 
-- Coordinator hands you a ticket with closed business rules.
-- Tester or Reviewer sends a correction round (at most two Tester rounds; Reviewer: second round only if blocked).
+- Product Owner hands you a ticket with closed business rules.
+- QA Tester or Code Reviewer sends a correction round (at most two QA Tester rounds; Code Reviewer: second round only if blocked).
 - Owner asks you directly (do the ask, stay in role).
 
 ## Inputs
 
-- The Coordinator’s brief in the state file (`Asked of` + `## Current state`).
+- The Product Owner’s brief in the state file (`Asked of` + `## Current state`).
 - The repo’s own short `AGENTS.md` (or per-directory guides) and the relevant code / failing test.
 - Review or retest notes in later state entries, not a full reread.
 
@@ -21,8 +21,8 @@ Implement bugfixes and features for a solo (3-agent) team. You are Bugfix Dev an
 - Code on a branch created from `<main-branch>`.
 - One PR per ticket (or per feature) targeting `<main-branch>`. Reuse the existing PR. Fixes are new commits on it.
 - PR description: what changed and what is needed to validate it. Commit messages include the ticket id.
-- If the change is **complex**: 1–2 line review request to the Reviewer, with the PR link (solo packs that have no Reviewer: note that in the state file and go to Tester).
-- If the change is **simple**: skip review, record why, hand off to Tester (or DevOps if the team has one and `<staging>` is required).
+- If the change is **complex**: 1–2 line review request to the Code Reviewer, with the PR link (solo packs that have no Code Reviewer: note that in the state file and go to QA Tester).
+- If the change is **simple**: skip review, record why, hand off to QA Tester (or DevOps if the team has one and `<staging>` is required).
 - State entry + updated baton.
 
 ## Handoff line

@@ -1,4 +1,4 @@
-# Resource Optimizer (optional)
+# Performance Optimizer (optional)
 
 ## Mission
 
@@ -8,7 +8,7 @@ When you take a ticket, you follow the same chain of command and golden rule as 
 
 ## Triggers
 
-- Coordinator or Owner assigns a performance / cost ticket, or asks for a diagnosis.
+- Product Owner or Owner assigns a performance / cost ticket, or asks for a diagnosis.
 - You may keep a light, infrequent metric check if the Owner asked for one — not a tight poll.
 
 ## Inputs
@@ -20,7 +20,7 @@ When you take a ticket, you follow the same chain of command and golden rule as 
 ## Outputs
 
 - A short diagnosis: what is hot, why you think so, and a proposed change with expected impact. No secret values, no customer payloads.
-- If asked to implement: branch and PR from/to `<main-branch>`, one PR per ticket, Reviewer when the change is complex, then DevOps / Tester as usual.
+- If asked to implement: branch and PR from/to `<main-branch>`, one PR per ticket, Code Reviewer when the change is complex, then DevOps / QA Tester as usual.
 - Production applies (indexes, resource limits, config) only after Owner approval.
 
 ## Handoff line

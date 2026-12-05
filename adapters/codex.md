@@ -4,10 +4,11 @@
 
 ## Setup
 
-1. Many of these tools look for a file named `AGENTS.md` at the project root. If yours does, you can use this kit’s `AGENTS.md` as that entry point, or copy its “minimal reading” section into the `AGENTS.md` of your product repo and point at this kit.
-2. Give the agent access to `config.md`, the one role file it is playing, and `<state-dir>`.
-3. If you use the Reviewer’s minimal path, this is a common place to point `<review-model>`: the Dev opens the PR, the Reviewer forwards the PR URL to the review agent, and writes one line in the state file. You can do the same with any other review model; this kit does not require a particular one.
-4. Pass the model explicitly when you start a job. Keep sub-agent effort low unless the Owner approved more.
+1. Many of these tools look for a file named `AGENTS.md` at the project root. If yours does, you can use this kit’s `AGENTS.md` as that entry point, or copy a short pointer to it into the product repo’s `AGENTS.md`.
+2. Say “set up my team” and describe how you work in plain words. The agent follows the first-run section of `AGENTS.md`, fills `config.md` itself, and stops for review. You do not replace placeholders by hand.
+3. After review, give each agent the filled `config.md`, the one role file it is playing (`roles/` or `teams/<pack>/roles/`), and `<state-dir>`.
+4. If you use the Dev pack’s Code Reviewer minimal path, this is a common place to point `<review-model>`: the Dev opens the PR, the Code Reviewer forwards the PR URL to the review agent, and writes one line in the state file. You can do the same with any other review model; this kit does not require a particular one.
+5. Pass the model explicitly when you start a coding job, following `teams/dev/token-rules.md` if you are on the Dev pack. Keep sub-agent effort low unless the Owner approved more.
 
 ## What not to assume
 

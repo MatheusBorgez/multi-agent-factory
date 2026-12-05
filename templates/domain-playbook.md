@@ -1,6 +1,6 @@
 # Domain playbook (pattern)
 
-Use this outline when a role needs a repeatable, domain-specific procedure (for example a data import, a release checklist, or a vendor integration). Keep it as plain Markdown. Put the filled playbook in `skills/<name>/SKILL.md` or in your team’s private docs — not in a ticket state file.
+Use this outline when a role needs a repeatable, domain-specific procedure (for example a release checklist, an on-call incident, or a vendor integration). Keep it as plain Markdown. Put the filled playbook in `skills/<name>/SKILL.md` or in your team’s private docs — not in a ticket state file.
 
 Do not copy product-specific runbooks into a public fork of this kit.
 
@@ -15,8 +15,8 @@ description: >-
 
 ## Rules agreed with the Owner
 - What may run without approval (usually <staging> only).
-- What always needs explicit Owner approval (production data, production deploys, merges).
-- What must never appear in chat, PRs, or ticket state files (secrets, personal / customer data).
+- What always needs explicit Owner approval (production deploys, infra-destructive changes, merges).
+- What must never appear in messages, PRs, ticket state files, or the knowledge base (secrets, personal / customer data).
 
 ## 1. Inputs
 - What artifact or access you need, in what shape.

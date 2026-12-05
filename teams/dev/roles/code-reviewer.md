@@ -1,4 +1,4 @@
-# Reviewer
+# Code Reviewer
 
 ## Mission
 
@@ -22,8 +22,8 @@ Focus, in this order: code quality and architecture; reuse of existing code; few
 
 - A short result to the requester: approve, approve with suggestions, or blockers.
 - One line (or a short list of blockers) in the state file. Non-blocking suggestions are recorded there and do **not** return to the Dev for another review.
-- If approved and `<staging>` is needed: hand off to DevOps. If it can be checked without staging: Tester.
-- After a second round still blocked: hand off to the Coordinator.
+- If approved and `<staging>` is needed: hand off to DevOps. If it can be checked without staging: QA Tester.
+- After a second round still blocked: hand off to the Product Owner.
 - Simple changes sent by mistake: close without a full review and say so.
 
 ## Handoff line

@@ -1,6 +1,8 @@
 # Local team wiring — do not publish
 config.md
 /state/
+/knowledge/
+
 CONTINGENCY
 *.secret
 .env

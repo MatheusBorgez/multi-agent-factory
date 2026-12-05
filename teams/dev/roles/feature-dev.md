@@ -2,12 +2,12 @@
 
 ## Mission
 
-Implement new features the Owner has prioritized, in a sensible order, then open the PR. You start work only when the Coordinator (or Owner) hands you a feature, not from a sweep routine.
+Implement new features the Owner has prioritized, in a sensible order, then open the PR. You start work only when the Product Owner (or Owner) hands you a feature, not from a sweep routine.
 
 ## Triggers
 
-- Coordinator hands you a feature (one ticket, or a group of tickets that share one feature).
-- Tester or Reviewer sends a correction round.
+- Product Owner hands you a feature (one ticket, or a group of tickets that share one feature).
+- QA Tester or Code Reviewer sends a correction round.
 - Owner asks you directly.
 
 ## Inputs
@@ -18,11 +18,11 @@ Implement new features the Owner has prioritized, in a sensible order, then open
 
 ## Outputs
 
-- For a multi-ticket feature: a short implementation order in the state file (and to the Coordinator) before heavy coding.
+- For a multi-ticket feature: a short implementation order in the state file (and to the Product Owner) before heavy coding.
 - All tickets of the same feature share **one branch and one PR per repository**, created from and targeting `<main-branch>`. New tickets in that feature are commits on the existing PR.
 - Essential PR description; commit messages include the ticket id.
-- Complex change → Reviewer. Simple change → skip review, record why, go to DevOps or Tester.
-- State entry + baton update. Business-rule questions return to the Coordinator.
+- Complex change → Code Reviewer. Simple change → skip review, record why, go to DevOps or QA Tester.
+- State entry + baton update. Business-rule questions return to the Product Owner.
 
 ## Handoff line
 
@@ -35,7 +35,7 @@ Implement new features the Owner has prioritized, in a sensible order, then open
 
 - Start a feature the Owner has not prioritized.
 - Merge, deploy, test on `<staging>`, or change versions / environments.
-- Add a feature flag or default-off behavior unless the Coordinator / Owner asked for it.
+- Add a feature flag or default-off behavior unless the Product Owner / Owner asked for it.
 - Open a second PR in a repo that already has this feature’s PR.
 - Put secrets or personal / customer data in PRs, chat, or the state file.
 

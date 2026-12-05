@@ -4,11 +4,11 @@ This kit is plain Markdown. Cursor can read it like any other repo files. The no
 
 ## Setup
 
-1. Give each agent (or each chat) access to this kit folder, or add the folder to the workspace.
-2. Point the agent at `AGENTS.md` as the first file to read. If you use project rules, a user rule, or a team rule, you can point that rule at `AGENTS.md` plus **one** role file. Do not drop the entire `roles/` directory into every agent’s always-on context.
-3. Put a filled `config.md` where the agents can read it. Keep live ticket state in `<state-dir>`, not in a public repo.
+1. Give the agent access to this kit folder, or add the folder to the workspace, and point it at `AGENTS.md`.
+2. Say “set up my team” and describe how you work in plain words. The agent follows the first-run section of `AGENTS.md`: it adapts the existing model, fills `config.md` itself, and stops for you to review. You do not replace placeholders by hand.
+3. After review, each agent (or chat) gets `AGENTS.md` plus **one** role file (`roles/` or `teams/<pack>/roles/`) and the filled `config.md`. Do not drop every role directory into every agent’s always-on context. Keep live work-item state in `<state-dir>`, not in a public repo.
 4. Optional: copy or add the folders in `skills/` as project skills if your Cursor build uses the Agent Skills `SKILL.md` format (frontmatter `name` + `description`). If you are not sure, skip this — loading `AGENTS.md` and the protocol files is enough.
-5. Coding jobs: pass the model explicitly, as in `token-economy.md`. One coding job per ticket. Default sub-agent effort is low.
+5. Sub-agents default to low effort. Software teams: pass the coding model explicitly, as in `teams/dev/token-rules.md`, and use one coding job per ticket.
 
 ## Per-role agents
 
