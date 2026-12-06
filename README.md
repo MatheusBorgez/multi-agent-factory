@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Multi-Agent Factory" width="480">
+</p>
+
 # AI Agent Team Kit
 
 A kit for **any kind of AI agent team**. The core is plain Markdown: tool-agnostic, LLM-agnostic, and domain-agnostic. Any model that can read files can follow it — software delivery, or any other work.
